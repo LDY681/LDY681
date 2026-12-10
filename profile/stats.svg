@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Dayu Liu&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 75, Total Commits  : 2693, Total PRs: 107, Total Issues: 88, Contributed to (last year): 7</desc>
+        <desc id="descId">Total Stars Earned: 75, Total Commits  : 2694, Total PRs: 107, Total Issues: 88, Contributed to (last year): 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 67.82669312274516;
+        stroke-dashoffset: 66.73779617054319;
       }
     }
   
